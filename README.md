@@ -1,4 +1,4 @@
-[<div align="center">
+[[<div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,100:1b1b1b&height=240&section=header&text=KRYTONIX&fontSize=54&fontColor=F2F2F2&fontAlignY=38&desc=JAVA%20%E2%80%A2%20WEB%20%E2%80%A2%20MINECRAFT&descAlignY=60&animation=twinkling&font=Silkscreen" width="100%" alt="Animated KRYTONIX profile banner">
 
   <img src="https://api.mcheads.org/head/Savvge/128" width="76" alt="Minecraft avatar">
@@ -63,7 +63,7 @@ A dark, pixel-inspired showcase for my web, app and Minecraft work.
 </div>
 
 ## Connect
-
+](https://serei3n.com/)
 Have a project idea, a question, or just want to say hi?
 
 - **GitHub:** [@HOSTER-noob](https://github.com/HOSTER-noob)
