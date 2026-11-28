@@ -32,4 +32,4 @@
 <div align="center">
   <sub>CODE · BUILD · REPEAT</sub>
 </div>
-](https://serei3n.com/)
+
