@@ -63,7 +63,7 @@ A dark, pixel-inspired showcase for my web, app and Minecraft work.
 </div>
 
 ## Connect
-](https://serei3n.com/)
+](krytonix-portfolio.vercel.app)
 Have a project idea, a question, or just want to say hi?
 
 - **GitHub:** [@HOSTER-noob](https://github.com/HOSTER-noob)
