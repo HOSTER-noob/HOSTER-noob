@@ -4,10 +4,7 @@
 
 <p align="center">
   <img src="banner.jfif" alt="Hello there :D" />
-  <a href="#about-me">About</a> •
-  <a href="#what-i-do">What I Do</a> •
-  <a href="#communities">Communities</a> •
-  <a href="#contact">Contact</a>
+
 </p>
 
 
