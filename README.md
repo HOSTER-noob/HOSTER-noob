@@ -21,23 +21,16 @@
 Uhm, why are you inspecting the code? But anyway, here are some fun facts about me... I want to speak Russian so bad. • I think I might have a gambling addiction.
 -->
 
-<img src="assets/nft.png" width="270" align="left" alt="NFT" />
-<img src="assets/about.svg" width="500" alt="Hey, I'm Swezy!" />
+<img src="nft.png" width="270" align="left" alt="NFT" />
+<img src="about.svg" width="500" alt="Hey, I'm Swezy!" />
 
 <br clear="all" />
 
-<img src="assets/into.svg" width="500" align="left" alt="What am I into?" />
+<img src="into.svg" width="500" align="left" alt="What am I into?" />
 <br />
-<img src="assets/hidden.gif" width="270" align="right" alt="Hat" />
+<img src="hidden.gif" width="270" align="right" alt="Hat" />
 
 <br clear="all" />
-
-<p align="left">
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://swezy.dev/blog/turkish-card-skimmer-takedown">Card Skimmer Takedown write-up</a> •
-  <a href="https://swezy.dev/blog/whitepages-account-takeover">Whitepages write-up</a> •
-  <a href="https://github.com/SwezyDev/Whitepages-PoC">Whitepages PoC</a>
-</p>
 
 
 <br /><br />
