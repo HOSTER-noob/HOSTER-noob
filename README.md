@@ -1,22 +1,72 @@
-<h1 align="center">Developer Vrishank Kasturi</h1>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=hoster-noob&label=Profile%20views&color=0e75b6&style=flat" alt="hoster-noob" /> </p>
+# HOSTER-noob
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=hoster-noob" alt="hoster-noob" /></a> </p>
-
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://instagram.com/kryvvv_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="kryvvv_" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&center=true&vCenter=true&width=400&lines=Rock+Paper+Scissors+Game+" alt="Rock Paper Scissors" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://pugjs.org" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/pug.svg" alt="pug" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.rabbitmq.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" alt="rabbitMQ" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://vuetifyjs.com/en/" target="_blank" rel="noreferrer"> <img src="https://bestofjs.org/logos/vuetify.svg" alt="vuetify" width="40" height="40"/> </a> </p>
+## 🎮 **Your Turn: HOSTER-noob**
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=hoster-noob&show_icons=true&locale=en&layout=compact" alt="hoster-noob" /></p>
+**Current Move:** ✨ New game starting!
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=hoster-noob&show_icons=true&locale=en" alt="hoster-noob" /></p>
+**How to play:** Comment on this issue with your choice: **Rock**, **Paper**, or **Scissors**. I'll process your move and update the board!
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=hoster-noob&" alt="hoster-noob" /></p>
+<details>
+  <summary>📜 Game Rules</summary>
+  
+  1. **Rock** beats **Scissors** → Rock wins
+  2. **Scissors** beats **Paper** → Scissors wins  
+  3. **Paper** beats **Rock** → Paper wins
+  4. Same choice = **Draw**!
+  
+  ---
+  
+  ### 📊 Recent Moves
+  
+  | Move | Player | Result |
+  |------|--------|--------|
+  | first game | HOSTER-noob | Starting new game |
+</details>
 
+<p align="center">
+  <a href="https://github.com/HOSTER-noob/HOSTER-noob/issues/new?title=Move:+Rock&body=Just+press+Submit+new+issue."><img src="https://img.shields.io/badge/🎮-Make+Your+Move-FF6B6B?style=for-the-badge&logo=github&logoColor=white" alt="Make Your Move"></a>
+  <a href="https://github.com/HOSTER-noob/HOSTER-noob/issues/new?title=Move:+Paper&body=Just+press+Submit+new+issue."><img src="https://img.shields.io/badge/🎮-Make+Your+Move-FF6B6B?style=for-the-badge&logo=github&logoColor=white" alt="Make Your Move"></a>
+  <a href="https://github.com/HOSTER-noob/HOSTER-noob/issues/new?title=Move:+Scissors&body=Just+press+Submit+new+issue."><img src="https://img.shields.io/badge/🎮-Make+Your+Move-FF6B6B?style=for-the-badge&logo=github&logoColor=white" alt="Make Your Move"></a>
+</p>
 
+---
+
+## 👋 About Me
+
+**Vrishank Kasturi** • 13 years old • 8th Grade
+
+Full‑stack developer in training 🧑‍💻  
+I build **websites**, **web apps**, **Android apps**, and **games**.
+
+🔭 I'm currently learning: JavaScript, Python, game development  
+🌱 I'm currently exploring: React, Firebase, game physics  
+💬 Ask me about: coding for beginners, game ideas, app development  
+📥 Reach me: [email](mailto:vrishank.kasturi@example.com) · [GitHub](https://github.com/HOSTER-noob)
+
+---
+
+## 🛠️ Tech Stack
+
+<img src="https://skillicons.dev/icons?i=html,css,javascript,java,cplusplus" alt="Tech stack" />
+
+---
+
+## 📫 Connect
+
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vrishank-kasturi)  
+[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/HOSTER-noob)  
+[![Email](https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:vrishank.kasturi@example.com)
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=HOSTER-noob&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views" />
+</p>
+
+<p align="center">
+  <em>Made with ❤️ by Vrishank | <a href="https://github.com/HOSTER-noob/HOSTER-noob">View on GitHub</a></em>
+</p>
