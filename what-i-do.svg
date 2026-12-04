@@ -36,8 +36,8 @@
   </style>
 
   
-  <text class="title" x="480" y="36" text-anchor="middle">Full-Stack Engineering Skills</text>
-  <line class="rule" x1="310" x2="650" y1="48" y2="48" />
+  <text class="title" x="480" y="36" text-anchor="middle">Skills I Know &amp;</text>
+  <line class="rule" x1="330" x2="630" y1="48" y2="48" />
 
   
   <rect class="card" x="24" y="66" width="444" height="340" rx="10" />
@@ -105,7 +105,7 @@
 
   
   <rect class="card" x="492" y="426" width="444" height="360" rx="10" />
-  <text class="h" x="714" y="454" text-anchor="middle">🏛️ Architecture &amp; Leadership</text>
+  <text class="h" x="714" y="454" text-anchor="middle">🏛️ Architecture &amp; Core Concepts</text>
   <line class="rule" x1="584" x2="844" y1="464" y2="464" />
 
   <circle class="dot" cx="512" cy="488" r="3" />
@@ -120,6 +120,6 @@
   <text x="526" y="600"><tspan class="b">Security:</tspan> OWASP security best practices</text>
 
   <circle class="dot" cx="512" cy="632" r="3" />
-  <text x="526" y="636"><tspan class="b">Engineering Culture:</tspan> Code reviews &amp; mentoring</text>
-  <text x="526" y="654">junior developers</text>
+  <text x="526" y="636"><tspan class="b">Code Quality:</tspan> Clean code reviews, debugging &amp;</text>
+  <text x="526" y="654">collaborative building</text>
 </svg>
