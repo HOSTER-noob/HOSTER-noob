@@ -62,7 +62,7 @@
 
   
   <rect class="card" x="492" y="66" width="444" height="340" rx="10" />
-  <text class="h" x="714" y="94" text-anchor="middle">⚙️ Backend, APIs &amp; Data</text>
+  <text class="h" x="714" y="94" text-anchor="middle"> Backend, APIs &amp; Data</text>
   <line class="rule" x1="604" x2="824" y1="104" y2="104" />
 
   <circle class="dot" cx="512" cy="128" r="3" />
