@@ -1,63 +1,156 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="480" viewBox="0 0 900 480" xmlns:c2pa="http://c2pa.org/manifest">
-<style>
-text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;font-size:14px;fill:#1f2328}
-.h{font-size:19px;font-weight:600}
-.b{font-weight:700}
-.dot{fill:#0066ff}
-.rule{stroke:#d1d9e0;stroke-width:1}
-@media (prefers-color-scheme:dark){text{fill:#e6edf3}.rule{stroke:#3d444d}}
-</style>
-<text class="h" x="225" y="36" text-anchor="middle" textLength="146" lengthAdjust="spacing">🛠️ Development</text>
-<line class="rule" x1="152" x2="298" y1="47" y2="47"/>
-<circle class="dot" cx="34" cy="65" r="3"/>
-<text x="50" y="70"><tspan class="b">Python</tspan> &amp; <tspan class="b">Batch</tspan></text>
-<circle class="dot" cx="34" cy="87" r="3"/>
-<text x="50" y="92">Tools, bots &amp; automation scripts</text>
-<circle class="dot" cx="34" cy="109" r="3"/>
-<text x="50" y="114">API design &amp; RESTful integrations (<tspan class="b">Postman</tspan>)</text>
-<circle class="dot" cx="34" cy="131" r="3"/>
-<text x="50" y="136">License key &amp; payment systems</text>
-<circle class="dot" cx="34" cy="153" r="3"/>
-<text x="50" y="158">Databases: <tspan class="b">SQLite, MySQL, MongoDB,</tspan></text>
-<text x="50" y="180"><tspan class="b">phpMyAdmin, Supabase</tspan></text>
-<circle class="dot" cx="34" cy="197" r="3"/>
-<text x="50" y="202">Editors: <tspan class="b">VS Code, Visual Studio,</tspan></text>
-<text x="50" y="224"><tspan class="b">Notepad++, Obsidian, Nano</tspan></text>
-<text class="h" x="675" y="36" text-anchor="middle" textLength="310" lengthAdjust="spacing">🧬 Reverse Engineering &amp; Malware</text>
-<line class="rule" x1="520" x2="830" y1="47" y2="47"/>
-<circle class="dot" cx="484" cy="65" r="3"/>
-<text x="500" y="70">Disassembly &amp; debugging: <tspan class="b">Ghidra,</tspan></text>
-<text x="500" y="92"><tspan class="b">IDA Pro, x64dbg, dnSpy</tspan></text>
-<circle class="dot" cx="484" cy="109" r="3"/>
-<text x="500" y="114">PE analysis: <tspan class="b">Detect It Easy, CFF Explorer</tspan></text>
-<circle class="dot" cx="484" cy="131" r="3"/>
-<text x="500" y="136">Sandboxes: <tspan class="b">AnyRun, Triage, VirusTotal</tspan></text>
-<circle class="dot" cx="484" cy="153" r="3"/>
-<text x="500" y="158">Malware &amp; batch file deobfuscation</text>
-<circle class="dot" cx="484" cy="175" r="3"/>
-<text x="500" y="180">Vulnerability research &amp; exploit discovery</text>
-<text class="h" x="225" y="298" text-anchor="middle" textLength="220" lengthAdjust="spacing">🔐 Pentesting &amp; Network</text>
-<line class="rule" x1="115" x2="335" y1="309" y2="309"/>
-<circle class="dot" cx="34" cy="327" r="3"/>
-<text x="50" y="332">Traffic analysis: <tspan class="b">Burp Suite, Wireshark, Nmap</tspan></text>
-<circle class="dot" cx="34" cy="349" r="3"/>
-<text x="50" y="354">Proxy interception: <tspan class="b">mitmproxy,</tspan></text>
-<text x="50" y="376"><tspan class="b">HTTP Toolkit, HTTP Debugger</tspan></text>
-<circle class="dot" cx="34" cy="393" r="3"/>
-<text x="50" y="398">Bug bounty hunting</text>
-<circle class="dot" cx="34" cy="415" r="3"/>
-<text x="50" y="420">Remote access: <tspan class="b">RDP, PuTTY, Termius, FileZilla</tspan></text>
-<text class="h" x="675" y="298" text-anchor="middle" textLength="250" lengthAdjust="spacing">🏠 Infrastructure &amp; Homelab</text>
-<line class="rule" x1="550" x2="800" y1="309" y2="309"/>
-<circle class="dot" cx="484" cy="327" r="3"/>
-<text x="500" y="332">Deployment: <tspan class="b">Docker, Nginx, PM2, Git</tspan></text>
-<circle class="dot" cx="484" cy="349" r="3"/>
-<text x="500" y="354">Monitoring with <tspan class="b">Grafana</tspan></text>
-<circle class="dot" cx="484" cy="371" r="3"/>
-<text x="500" y="376"><tspan class="b">Linux</tspan> (Arch, Ubuntu, Kali, REMnux) &amp; <tspan class="b">Windows</tspan> 10/11</text>
-<circle class="dot" cx="484" cy="393" r="3"/>
-<text x="500" y="398">Virtualization with <tspan class="b">VMware Workstation</tspan></text>
-<circle class="dot" cx="484" cy="415" r="3"/>
-<text x="500" y="420">Hardware: <tspan class="b">ThinkPad, Raspberry Pi, Flipper Zero,</tspan></text>
-<text x="500" y="442"><tspan class="b">JetKVM, Umbrel, Ledger</tspan></text>
-<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTphNDhlNjdmZC01N2Q0LTQ0MmYtODU1OC1lYTI4MDI3NDk5ZjgAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaKQ4xaFHaKkeUJ2+Tnl0f8wAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo2YTUyNGI2Yi1lODE3LTQzZTYtYWVjZi00MTc2YTM2OTFiOWFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoPxNssQ1XnZu0s47eYkrobwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggdPL3wGV5cnuZEYfISd0ag73aZTfLIqk5R/nw7YtMTPekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaHs32SMQS//d+T8qApzTWjEAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIK3FwLyBf4GQtoRe7BqQ7q6ueKUqh3PeNszhVsGabBvsZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GRCgZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmE0OGU2N2ZkLTU3ZDQtNDQyZi04NTU4LWVhMjgwMjc0OTlmOC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjdmNWEyYTg5LWU4MjMtNDJmMS1iN2E0LTM4ZTRkY2NkOWIxOHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCB08vfAZXlye5kRh8hJ3RqDvdplN8siqTlH+fDti0xM96JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggBrtFo8aKLwj1RHOh2RgpGlqfr8h3Vsm1DWdycBSFIPmiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg0YYPb3wBPqP0SRsIfyoxrNkGS6Q8zWp1X+dMml5uVAF0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQGNFHocnQZX0eBYi7HllhbmFRghbP+Uc0inooOm1u0gnIZjjgOgRzziKpqcy6n5KukZqsASzNHlETR6dApeOS7k=</c2pa:manifest></metadata></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="900" viewBox="0 0 960 900">
+  <style>
+    text {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 13px;
+      fill: #1f2328;
+    }
+    .title {
+      font-size: 20px;
+      font-weight: 700;
+    }
+    .h {
+      font-size: 15.5px;
+      font-weight: 600;
+    }
+    .b {
+      font-weight: 700;
+    }
+    .dot {
+      fill: #0066ff;
+    }
+    .rule {
+      stroke: #d1d9e0;
+      stroke-width: 1;
+    }
+    .card {
+      fill: #f6f8fa;
+      stroke: #d1d9e0;
+      stroke-width: 1;
+    }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #e6edf3; }
+      .rule { stroke: #3d444d; }
+      .card { fill: #161b22; stroke: #30363d; }
+    }
+  </style>
+
+  
+  <text class="title" x="480" y="36" text-anchor="middle">Full-Stack Engineering, Security &amp; Infrastructure Stack</text>
+  <line class="rule" x1="210" x2="750" y1="48" y2="48" />
+
+  
+  <rect class="card" x="24" y="66" width="444" height="392" rx="10" />
+  <text class="h" x="246" y="94" text-anchor="middle">🛠️ Full-Stack &amp; App Development</text>
+  <line class="rule" x1="116" x2="376" y1="104" y2="104" />
+
+  <circle class="dot" cx="44" cy="126" r="3" />
+  <text x="58" y="130"><tspan class="b">Languages:</tspan> TypeScript, JS (ES6+), Python, Batch,</text>
+  <text x="58" y="148">HTML, SQL, Node.js, Java, Go, C#</text>
+
+  <circle class="dot" cx="44" cy="172" r="3" />
+  <text x="58" y="176"><tspan class="b">Frontend:</tspan> React, Angular, Next.js, Nuxt</text>
+
+  <circle class="dot" cx="44" cy="200" r="3" />
+  <text x="58" y="204"><tspan class="b">Styling &amp; State:</tspan> Tailwind CSS, Redux Toolkit,</text>
+  <text x="58" y="222">Zustand, TanStack Query</text>
+
+  <circle class="dot" cx="44" cy="246" r="3" />
+  <text x="58" y="250"><tspan class="b">Backend &amp; Automation:</tspan> Express, NestJS, FastAPI,</text>
+  <text x="58" y="268">Django, Spring Boot, bots, license &amp; payment tools</text>
+
+  <circle class="dot" cx="44" cy="292" r="3" />
+  <text x="58" y="296"><tspan class="b">APIs &amp; Comms:</tspan> REST (Postman), GraphQL,</text>
+  <text x="58" y="314">WebSockets (Socket.io), gRPC</text>
+
+  <circle class="dot" cx="44" cy="338" r="3" />
+  <text x="58" y="342"><tspan class="b">Databases &amp; ORMs:</tspan> PostgreSQL, MySQL, SQLite,</text>
+  <text x="58" y="360">MongoDB, Supabase, phpMyAdmin, Prisma,</text>
+  <text x="58" y="378">TypeORM, Hibernate, SQLAlchemy</text>
+
+  <circle class="dot" cx="44" cy="402" r="3" />
+  <text x="58" y="406"><tspan class="b">Caching &amp; Queues:</tspan> Redis, RabbitMQ, Apache Kafka</text>
+
+  <circle class="dot" cx="44" cy="430" r="3" />
+  <text x="58" y="434"><tspan class="b">Testing:</tspan> Jest, Vitest, React Testing Library,</text>
+  <text x="58" y="450">Cypress, Playwright</text>
+
+  
+  <rect class="card" x="492" y="66" width="444" height="392" rx="10" />
+  <text class="h" x="714" y="94" text-anchor="middle">🧬 Reverse Engineering &amp; Malware</text>
+  <line class="rule" x1="576" x2="852" y1="104" y2="104" />
+
+  <circle class="dot" cx="512" cy="126" r="3" />
+  <text x="526" y="130"><tspan class="b">Disassembly &amp; Debug:</tspan> Ghidra, IDA Pro,</text>
+  <text x="526" y="148">x64dbg, dnSpy</text>
+
+  <circle class="dot" cx="512" cy="174" r="3" />
+  <text x="526" y="178"><tspan class="b">PE &amp; Binary Inspection:</tspan> Detect It Easy,</text>
+  <text x="526" y="196">CFF Explorer</text>
+
+  <circle class="dot" cx="512" cy="222" r="3" />
+  <text x="526" y="226"><tspan class="b">Sandboxes &amp; Triage:</tspan> AnyRun, Triage, VirusTotal</text>
+
+  <circle class="dot" cx="512" cy="252" r="3" />
+  <text x="526" y="256"><tspan class="b">Deobfuscation:</tspan> Malware &amp; batch script unpacking</text>
+
+  <circle class="dot" cx="512" cy="282" r="3" />
+  <text x="526" y="286"><tspan class="b">Research:</tspan> Vulnerability research &amp; exploit discovery</text>
+
+  <circle class="dot" cx="512" cy="312" r="3" />
+  <text x="526" y="316"><tspan class="b">Architecture &amp; Leadership:</tspan> Microservices vs.</text>
+  <text x="526" y="334">monolith trade-offs, system design, OWASP</text>
+  <text x="526" y="352">security best practices, code reviews &amp; mentoring</text>
+
+  
+  <rect class="card" x="24" y="476" width="444" height="398" rx="10" />
+  <text class="h" x="246" y="504" text-anchor="middle">🔐 Pentesting &amp; Network Security</text>
+  <line class="rule" x1="116" x2="376" y1="514" y2="514" />
+
+  <circle class="dot" cx="44" cy="538" r="3" />
+  <text x="58" y="542"><tspan class="b">Traffic &amp; Recon:</tspan> Burp Suite, Wireshark, Nmap</text>
+
+  <circle class="dot" cx="44" cy="568" r="3" />
+  <text x="58" y="572"><tspan class="b">Proxy Interception:</tspan> mitmproxy, HTTP Toolkit,</text>
+  <text x="58" y="590">HTTP Debugger</text>
+
+  <circle class="dot" cx="44" cy="616" r="3" />
+  <text x="58" y="620"><tspan class="b">Offensive Testing:</tspan> Bug bounty hunting &amp; web</text>
+  <text x="58" y="638">application security assessments</text>
+
+  <circle class="dot" cx="44" cy="664" r="3" />
+  <text x="58" y="668"><tspan class="b">Remote Operations:</tspan> RDP, PuTTY, Termius, FileZilla</text>
+
+  <circle class="dot" cx="44" cy="694" r="3" />
+  <text x="58" y="698"><tspan class="b">Editors &amp; Tooling:</tspan> VS Code, Visual Studio,</text>
+  <text x="58" y="716">Notepad++, Obsidian, Nano</text>
+
+  
+  <rect class="card" x="492" y="476" width="444" height="398" rx="10" />
+  <text class="h" x="714" y="504" text-anchor="middle">🏠 Cloud, DevOps &amp; Homelab</text>
+  <line class="rule" x1="584" x2="844" y1="514" y2="514" />
+
+  <circle class="dot" cx="512" cy="538" r="3" />
+  <text x="526" y="542"><tspan class="b">Containers &amp; VMs:</tspan> Docker, basic Kubernetes (K8s),</text>
+  <text x="526" y="560">VMware Workstation</text>
+
+  <circle class="dot" cx="512" cy="586" r="3" />
+  <text x="526" y="590"><tspan class="b">CI/CD &amp; Process:</tspan> Git, GitHub Actions, GitLab CI,</text>
+  <text x="526" y="608">Jenkins, PM2</text>
+
+  <circle class="dot" cx="512" cy="634" r="3" />
+  <text x="526" y="638"><tspan class="b">Cloud &amp; Infra:</tspan> AWS (EC2, S3, RDS, Lambda),</text>
+  <text x="526" y="656">GCP, Azure, Nginx, basic Terraform</text>
+
+  <circle class="dot" cx="512" cy="682" r="3" />
+  <text x="526" y="686"><tspan class="b">Monitoring &amp; Logs:</tspan> Grafana, Prometheus,</text>
+  <text x="526" y="704">Datadog, Sentry</text>
+
+  <circle class="dot" cx="512" cy="730" r="3" />
+  <text x="526" y="734"><tspan class="b">Operating Systems:</tspan> Linux (Arch, Ubuntu, Kali,</text>
+  <text x="526" y="752">REMnux) &amp; Windows 10/11</text>
+
+  <circle class="dot" cx="512" cy="778" r="3" />
+  <text x="526" y="782"><tspan class="b">Homelab Hardware:</tspan> ThinkPad, Raspberry Pi,</text>
+  <text x="526" y="800">Flipper Zero, JetKVM, Umbrel, Ledger</text>
+</svg>
