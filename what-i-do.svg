@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="900" viewBox="0 0 960 900">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="820" viewBox="0 0 960 820">
   <style>
     text {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
@@ -36,121 +36,90 @@
   </style>
 
   
-  <text class="title" x="480" y="36" text-anchor="middle">Full-Stack Engineering, Security &amp; Infrastructure Stack</text>
-  <line class="rule" x1="210" x2="750" y1="48" y2="48" />
+  <text class="title" x="480" y="36" text-anchor="middle">Full-Stack Engineering Skills</text>
+  <line class="rule" x1="310" x2="650" y1="48" y2="48" />
 
   
-  <rect class="card" x="24" y="66" width="444" height="392" rx="10" />
-  <text class="h" x="246" y="94" text-anchor="middle">🛠️ Full-Stack &amp; App Development</text>
-  <line class="rule" x1="116" x2="376" y1="104" y2="104" />
+  <rect class="card" x="24" y="66" width="444" height="340" rx="10" />
+  <text class="h" x="246" y="94" text-anchor="middle">🎨 Languages &amp; Frontend</text>
+  <line class="rule" x1="136" x2="356" y1="104" y2="104" />
 
-  <circle class="dot" cx="44" cy="126" r="3" />
-  <text x="58" y="130"><tspan class="b">Languages:</tspan> TypeScript, JS (ES6+), Python, Batch,</text>
-  <text x="58" y="148">HTML, SQL, Node.js, Java, Go, C#</text>
+  <circle class="dot" cx="44" cy="128" r="3" />
+  <text x="58" y="132"><tspan class="b">1. Languages:</tspan> TypeScript, HTML, JavaScript</text>
+  <text x="58" y="150">(ES6+), SQL, Node.js, Python, Java, Go, C#</text>
 
-  <circle class="dot" cx="44" cy="172" r="3" />
-  <text x="58" y="176"><tspan class="b">Frontend:</tspan> React, Angular, Next.js, Nuxt</text>
+  <circle class="dot" cx="44" cy="182" r="3" />
+  <text x="58" y="186"><tspan class="b">2. Frontend Frameworks:</tspan> React, Angular,</text>
+  <text x="58" y="204">SSR/SSG with Next.js &amp; Nuxt</text>
 
-  <circle class="dot" cx="44" cy="200" r="3" />
-  <text x="58" y="204"><tspan class="b">Styling &amp; State:</tspan> Tailwind CSS, Redux Toolkit,</text>
-  <text x="58" y="222">Zustand, TanStack Query</text>
+  <circle class="dot" cx="44" cy="236" r="3" />
+  <text x="58" y="240"><tspan class="b">3. Styling &amp; State:</tspan> Tailwind CSS, Redux Toolkit,</text>
+  <text x="58" y="258">Zustand, TanStack Query (React Query)</text>
 
-  <circle class="dot" cx="44" cy="246" r="3" />
-  <text x="58" y="250"><tspan class="b">Backend &amp; Automation:</tspan> Express, NestJS, FastAPI,</text>
-  <text x="58" y="268">Django, Spring Boot, bots, license &amp; payment tools</text>
-
-  <circle class="dot" cx="44" cy="292" r="3" />
-  <text x="58" y="296"><tspan class="b">APIs &amp; Comms:</tspan> REST (Postman), GraphQL,</text>
-  <text x="58" y="314">WebSockets (Socket.io), gRPC</text>
-
-  <circle class="dot" cx="44" cy="338" r="3" />
-  <text x="58" y="342"><tspan class="b">Databases &amp; ORMs:</tspan> PostgreSQL, MySQL, SQLite,</text>
-  <text x="58" y="360">MongoDB, Supabase, phpMyAdmin, Prisma,</text>
-  <text x="58" y="378">TypeORM, Hibernate, SQLAlchemy</text>
-
-  <circle class="dot" cx="44" cy="402" r="3" />
-  <text x="58" y="406"><tspan class="b">Caching &amp; Queues:</tspan> Redis, RabbitMQ, Apache Kafka</text>
-
-  <circle class="dot" cx="44" cy="430" r="3" />
-  <text x="58" y="434"><tspan class="b">Testing:</tspan> Jest, Vitest, React Testing Library,</text>
-  <text x="58" y="450">Cypress, Playwright</text>
+  <circle class="dot" cx="44" cy="290" r="3" />
+  <text x="58" y="294"><tspan class="b">8. Testing Tools:</tspan> Jest, Vitest,</text>
+  <text x="58" y="312">React Testing Library, Cypress, Playwright</text>
 
   
-  <rect class="card" x="492" y="66" width="444" height="392" rx="10" />
-  <text class="h" x="714" y="94" text-anchor="middle">🧬 Reverse Engineering &amp; Malware</text>
-  <line class="rule" x1="576" x2="852" y1="104" y2="104" />
+  <rect class="card" x="492" y="66" width="444" height="340" rx="10" />
+  <text class="h" x="714" y="94" text-anchor="middle">⚙️ Backend, APIs &amp; Data</text>
+  <line class="rule" x1="604" x2="824" y1="104" y2="104" />
 
-  <circle class="dot" cx="512" cy="126" r="3" />
-  <text x="526" y="130"><tspan class="b">Disassembly &amp; Debug:</tspan> Ghidra, IDA Pro,</text>
-  <text x="526" y="148">x64dbg, dnSpy</text>
+  <circle class="dot" cx="512" cy="128" r="3" />
+  <text x="526" y="132"><tspan class="b">4. Backend Frameworks:</tspan> Express, NestJS,</text>
+  <text x="526" y="150">FastAPI, Django, Spring Boot</text>
 
-  <circle class="dot" cx="512" cy="174" r="3" />
-  <text x="526" y="178"><tspan class="b">PE &amp; Binary Inspection:</tspan> Detect It Easy,</text>
-  <text x="526" y="196">CFF Explorer</text>
+  <circle class="dot" cx="512" cy="182" r="3" />
+  <text x="526" y="186"><tspan class="b">5. APIs &amp; Communication:</tspan> REST, GraphQL,</text>
+  <text x="526" y="204">WebSockets (Socket.io), gRPC</text>
 
-  <circle class="dot" cx="512" cy="222" r="3" />
-  <text x="526" y="226"><tspan class="b">Sandboxes &amp; Triage:</tspan> AnyRun, Triage, VirusTotal</text>
+  <circle class="dot" cx="512" cy="236" r="3" />
+  <text x="526" y="240"><tspan class="b">6. Databases &amp; ORMs:</tspan> PostgreSQL, MySQL,</text>
+  <text x="526" y="258">MongoDB with Prisma, TypeORM, Hibernate,</text>
+  <text x="526" y="276">SQLAlchemy</text>
 
-  <circle class="dot" cx="512" cy="252" r="3" />
-  <text x="526" y="256"><tspan class="b">Deobfuscation:</tspan> Malware &amp; batch script unpacking</text>
-
-  <circle class="dot" cx="512" cy="282" r="3" />
-  <text x="526" y="286"><tspan class="b">Research:</tspan> Vulnerability research &amp; exploit discovery</text>
-
-  <circle class="dot" cx="512" cy="312" r="3" />
-  <text x="526" y="316"><tspan class="b">Architecture &amp; Leadership:</tspan> Microservices vs.</text>
-  <text x="526" y="334">monolith trade-offs, system design, OWASP</text>
-  <text x="526" y="352">security best practices, code reviews &amp; mentoring</text>
+  <circle class="dot" cx="512" cy="308" r="3" />
+  <text x="526" y="312"><tspan class="b">7. Caching &amp; Queues:</tspan> Redis, RabbitMQ,</text>
+  <text x="526" y="330">Apache Kafka (async &amp; high traffic)</text>
 
   
-  <rect class="card" x="24" y="476" width="444" height="398" rx="10" />
-  <text class="h" x="246" y="504" text-anchor="middle">🔐 Pentesting &amp; Network Security</text>
-  <line class="rule" x1="116" x2="376" y1="514" y2="514" />
+  <rect class="card" x="24" y="426" width="444" height="360" rx="10" />
+  <text class="h" x="246" y="454" text-anchor="middle">☁️ DevOps, Cloud &amp; Observability</text>
+  <line class="rule" x1="116" x2="376" y1="464" y2="464" />
 
-  <circle class="dot" cx="44" cy="538" r="3" />
-  <text x="58" y="542"><tspan class="b">Traffic &amp; Recon:</tspan> Burp Suite, Wireshark, Nmap</text>
+  <circle class="dot" cx="44" cy="488" r="3" />
+  <text x="58" y="492"><tspan class="b">9. Containers &amp; Orchestration:</tspan> Docker and</text>
+  <text x="58" y="510">basic Kubernetes (K8s)</text>
 
-  <circle class="dot" cx="44" cy="568" r="3" />
-  <text x="58" y="572"><tspan class="b">Proxy Interception:</tspan> mitmproxy, HTTP Toolkit,</text>
-  <text x="58" y="590">HTTP Debugger</text>
+  <circle class="dot" cx="44" cy="542" r="3" />
+  <text x="58" y="546"><tspan class="b">10. CI/CD &amp; DevOps:</tspan> Git, GitHub Actions,</text>
+  <text x="58" y="564">GitLab CI, Jenkins</text>
 
-  <circle class="dot" cx="44" cy="616" r="3" />
-  <text x="58" y="620"><tspan class="b">Offensive Testing:</tspan> Bug bounty hunting &amp; web</text>
-  <text x="58" y="638">application security assessments</text>
+  <circle class="dot" cx="44" cy="596" r="3" />
+  <text x="58" y="600"><tspan class="b">11. Cloud &amp; Infrastructure:</tspan> AWS (EC2, S3, RDS,</text>
+  <text x="58" y="618">Lambda), GCP, Azure, Nginx, basic Terraform</text>
 
-  <circle class="dot" cx="44" cy="664" r="3" />
-  <text x="58" y="668"><tspan class="b">Remote Operations:</tspan> RDP, PuTTY, Termius, FileZilla</text>
-
-  <circle class="dot" cx="44" cy="694" r="3" />
-  <text x="58" y="698"><tspan class="b">Editors &amp; Tooling:</tspan> VS Code, Visual Studio,</text>
-  <text x="58" y="716">Notepad++, Obsidian, Nano</text>
+  <circle class="dot" cx="44" cy="650" r="3" />
+  <text x="58" y="654"><tspan class="b">12. Monitoring &amp; Logging:</tspan> Sentry, Datadog,</text>
+  <text x="58" y="672">Grafana, Prometheus</text>
 
   
-  <rect class="card" x="492" y="476" width="444" height="398" rx="10" />
-  <text class="h" x="714" y="504" text-anchor="middle">🏠 Cloud, DevOps &amp; Homelab</text>
-  <line class="rule" x1="584" x2="844" y1="514" y2="514" />
+  <rect class="card" x="492" y="426" width="444" height="360" rx="10" />
+  <text class="h" x="714" y="454" text-anchor="middle">🏛️ Architecture &amp; Leadership</text>
+  <line class="rule" x1="584" x2="844" y1="464" y2="464" />
 
-  <circle class="dot" cx="512" cy="538" r="3" />
-  <text x="526" y="542"><tspan class="b">Containers &amp; VMs:</tspan> Docker, basic Kubernetes (K8s),</text>
-  <text x="526" y="560">VMware Workstation</text>
+  <circle class="dot" cx="512" cy="488" r="3" />
+  <text x="526" y="492"><tspan class="b">13. Architecture Trade-offs:</tspan> Microservices vs.</text>
+  <text x="526" y="510">monolith decisions</text>
 
-  <circle class="dot" cx="512" cy="586" r="3" />
-  <text x="526" y="590"><tspan class="b">CI/CD &amp; Process:</tspan> Git, GitHub Actions, GitLab CI,</text>
-  <text x="526" y="608">Jenkins, PM2</text>
+  <circle class="dot" cx="512" cy="542" r="3" />
+  <text x="526" y="546"><tspan class="b">System Design:</tspan> Scalable, fault-tolerant end-to-end</text>
+  <text x="526" y="564">service architecture</text>
 
-  <circle class="dot" cx="512" cy="634" r="3" />
-  <text x="526" y="638"><tspan class="b">Cloud &amp; Infra:</tspan> AWS (EC2, S3, RDS, Lambda),</text>
-  <text x="526" y="656">GCP, Azure, Nginx, basic Terraform</text>
+  <circle class="dot" cx="512" cy="596" r="3" />
+  <text x="526" y="600"><tspan class="b">Security:</tspan> OWASP security best practices</text>
 
-  <circle class="dot" cx="512" cy="682" r="3" />
-  <text x="526" y="686"><tspan class="b">Monitoring &amp; Logs:</tspan> Grafana, Prometheus,</text>
-  <text x="526" y="704">Datadog, Sentry</text>
-
-  <circle class="dot" cx="512" cy="730" r="3" />
-  <text x="526" y="734"><tspan class="b">Operating Systems:</tspan> Linux (Arch, Ubuntu, Kali,</text>
-  <text x="526" y="752">REMnux) &amp; Windows 10/11</text>
-
-  <circle class="dot" cx="512" cy="778" r="3" />
-  <text x="526" y="782"><tspan class="b">Homelab Hardware:</tspan> ThinkPad, Raspberry Pi,</text>
-  <text x="526" y="800">Flipper Zero, JetKVM, Umbrel, Ledger</text>
+  <circle class="dot" cx="512" cy="632" r="3" />
+  <text x="526" y="636"><tspan class="b">Engineering Culture:</tspan> Code reviews &amp; mentoring</text>
+  <text x="526" y="654">junior developers</text>
 </svg>
