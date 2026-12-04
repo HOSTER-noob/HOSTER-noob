@@ -10,7 +10,6 @@
 
 <p align="center">
   <a href="https://portfolio.krytonixdev.workers.dev/"><img src="https://img.shields.io/badge/Website-portfolio-0066ff?style=for-the-badge&logo=awesomelists&logoColor=white" /></a> 
-  <a href="mailto:contact@krytonixdev"><img src="https://img.shields.io/badge/Email-contact@krytonixdev-0066ff?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 <a name="about-me"></a>
