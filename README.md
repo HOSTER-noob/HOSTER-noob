@@ -57,6 +57,7 @@ Uhm, why are you inspecting the code? But anyway, here are some fun facts about 
 <p align="center">
   <a href="mailto:contact@krytonixdev"><img src="https://img.shields.io/badge/Email-contact@krytonixdev-0066ff?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://www.instagram.com/kryvvv_/?hl=en"><img src="https://img.shields.io/badge/Instagram-contact@kryvvv_-0066ff?style=for-the-badge&logo=Instagram&logoColor=white" /></a>
+  <a href="https://discord.com/users/1398303841757298789"><img src="https://img.shields.io/badge/Discord-contact@NotVrishank-0066ff?style=for-the-badge&logo=Instagram&logoColor=white" /></a>
   
 </p>
 
