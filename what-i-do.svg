@@ -41,7 +41,7 @@
 
   
   <rect class="card" x="24" y="66" width="444" height="340" rx="10" />
-  <text class="h" x="246" y="94" text-anchor="middle">🎨 Languages &amp; Frontend</text>
+  <text class="h" x="246" y="94" text-anchor="middle"> Languages &amp; Frontend</text>
   <line class="rule" x1="136" x2="356" y1="104" y2="104" />
 
   <circle class="dot" cx="44" cy="128" r="3" />
@@ -84,7 +84,7 @@
 
   
   <rect class="card" x="24" y="426" width="444" height="360" rx="10" />
-  <text class="h" x="246" y="454" text-anchor="middle">☁️ DevOps, Cloud &amp; Observability</text>
+  <text class="h" x="246" y="454" text-anchor="middle"> DevOps, Cloud &amp; Observability</text>
   <line class="rule" x1="116" x2="376" y1="464" y2="464" />
 
   <circle class="dot" cx="44" cy="488" r="3" />
@@ -105,7 +105,7 @@
 
   
   <rect class="card" x="492" y="426" width="444" height="360" rx="10" />
-  <text class="h" x="714" y="454" text-anchor="middle">🏛️ Architecture &amp; Core Concepts</text>
+  <text class="h" x="714" y="454" text-anchor="middle"> Architecture &amp; Core Concepts</text>
   <line class="rule" x1="584" x2="844" y1="464" y2="464" />
 
   <circle class="dot" cx="512" cy="488" r="3" />
